@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Übungsbild-Editor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/src/oberflaeche/grundlage.css">
+<link rel="stylesheet" href="/src/oberflaeche/editor.css">
+</head>
+<body>
+<header class="bar">
+  <strong>Übungsbild-Editor</strong>
+  <select id="exercise" class="input" aria-label="Übung"></select>
+  <button id="create" class="button small">Neue Übung</button>
+  <span class="grow"></span>
+  <button id="undo" class="button small">Rückgängig</button>
+  <button id="redo" class="button small">Wiederholen</button>
+  <button id="review" class="button small" hidden>Neue Bilder prüfen</button>
+  <button id="export" class="button small">Diese ausgeben</button>
+  <button id="exportAll" class="button small primary">Alle neu ausgeben</button>
+</header>
+<main class="editor">
+  <section class="stage">
+    <div id="paper" class="paper"><canvas id="canvas" aria-label="Figur. Ziehen dreht den Blick, Mausrad zoomt."></canvas><div id="grips" class="grips"></div></div>
+    <div class="transport" id="modes"></div>
+    <div class="transport">
+      <button id="play" class="button">Abspielen</button>
+      <input id="time" type="range" min="0" max="1" step="0.01" aria-label="Stelle in der Bewegung">
+      <button id="dark" class="button small" aria-pressed="false">Dunkel</button>
+    </div>
+    <p id="status" class="muted small" role="status"></p>
+  </section>
+  <aside id="panel" class="panel"></aside>
+</main>
+<dialog id="createDialog" class="dialog">
+  <form id="createForm" method="dialog">
+    <h2>Neue Übung</h2>
+    <label class="field">Name<input id="newName" class="input" required maxlength="80" autocomplete="off"></label>
+    <label class="field">Anfangen mit einer Kopie von<select id="newFrom" class="input"></select></label>
+    <p class="muted small">Liegen, Sitzen, Stütz und Hang kommen aus der kopierten Übung.</p>
+    <p id="newError" class="form-error small" role="alert"></p>
+    <div class="form-actions"><button type="submit" class="button primary">Anlegen</button><button type="button" id="createCancel" class="button">Abbrechen</button></div>
+  </form>
+</dialog>
+<dialog id="removeDialog" class="dialog">
+  <h2>Übung löschen?</h2>
+  <p id="removeText"></p>
+  <div class="form-actions"><button id="removeYes" class="button danger">Löschen</button><button id="removeNo" class="button">Behalten</button></div>
+</dialog>
+<dialog id="compare" class="dialog wide">
+  <h2>Neue Bilder prüfen</h2>
+  <p class="muted">Links das bisherige Bild, rechts das neue. Die alten Dateien bleiben, bis du übernimmst.</p>
+  <div id="pairs"></div>
+  <div class="form-actions"><button id="accept" class="button primary">Übernehmen</button><button id="discard" class="button">Verwerfen</button></div>
+</dialog>
+<script type="module" src="/src/oberflaeche/editor.js"></script>
+</body>
+</html>

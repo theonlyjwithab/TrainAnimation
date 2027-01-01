@@ -1,0 +1,12 @@
+{
+  "colors": {
+    "primary": "#c82822",
+    "secondary": "#ee891d",
+    "cloth": "#4b4d53",
+    "gearLight": "#b9bdc4",
+    "gearDark": "#5b616b"
+  },
+  "muscleMass": 0.75,
+  "light": { "key": 2.7, "rim": 1.5, "ambient": 0.42 },
+  "output": { "size": 640, "fps": 12, "quality": 0.8 }
+}

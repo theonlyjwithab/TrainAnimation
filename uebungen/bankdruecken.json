@@ -1,0 +1,162 @@
+{
+  "version": 3,
+  "name": "Bankdrücken",
+  "trainwiseId": null,
+  "figure": "m",
+  "support": "back",
+  "hold": [
+    "foot.L",
+    "foot.R"
+  ],
+  "timing": {
+    "forward": 1.2,
+    "holdEnd": 0.25,
+    "back": 1,
+    "holdStart": 0.25
+  },
+  "still": 1,
+  "muscles": {
+    "brust": "primary",
+    "trizeps": "secondary",
+    "schultern": "secondary"
+  },
+  "equipment": [
+    {
+      "type": "langhantel",
+      "carried": "hands",
+      "width": 1.75,
+      "grip": "over"
+    },
+    {
+      "type": "bank"
+    }
+  ],
+  "camera": {
+    "turn": 48,
+    "lift": 18,
+    "zoom": 1,
+    "crop": "full"
+  },
+  "poses": {
+    "start": {
+      "hips": 0.996,
+      "hipsForward": 0,
+      "lift": 0.965,
+      "bar": [
+        0.92,
+        0
+      ],
+      "lean": 0,
+      "spine": 0,
+      "neck": 0,
+      "armL": {
+        "upper": [
+          0.8,
+          -0.35,
+          -0.55
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "armR": {
+        "upper": [
+          0.8,
+          -0.35,
+          -0.55
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "footL": {
+        "at": [
+          1.7,
+          0,
+          0.5
+        ],
+        "turn": 14,
+        "heel": 0,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          1.7,
+          0,
+          0.5
+        ],
+        "turn": 14,
+        "heel": 0,
+        "knee": 0
+      }
+    },
+    "end": {
+      "hips": 0.996,
+      "hipsForward": 0,
+      "lift": 0.965,
+      "bar": [
+        0.2,
+        0.2
+      ],
+      "lean": 0,
+      "spine": 0,
+      "neck": 0,
+      "armL": {
+        "upper": [
+          0.8,
+          -0.35,
+          -0.55
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "armR": {
+        "upper": [
+          0.8,
+          -0.35,
+          -0.55
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "footL": {
+        "at": [
+          1.7,
+          0,
+          0.5
+        ],
+        "turn": 14,
+        "heel": 0,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          1.7,
+          0,
+          0.5
+        ],
+        "turn": 14,
+        "heel": 0,
+        "knee": 0
+      }
+    }
+  }
+}

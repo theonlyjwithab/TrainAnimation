@@ -1,0 +1,157 @@
+{
+  "version": 3,
+  "name": "Latzug",
+  "trainwiseId": null,
+  "figure": "m",
+  "support": "seat",
+  "hold": [
+    "foot.L",
+    "foot.R"
+  ],
+  "timing": {
+    "forward": 1.2,
+    "holdEnd": 0.25,
+    "back": 1,
+    "holdStart": 0.25
+  },
+  "still": 1,
+  "muscles": {
+    "oberer_ruecken": "primary",
+    "bizeps": "secondary"
+  },
+  "equipment": [
+    {
+      "type": "latzug",
+      "width": 1.85,
+      "grip": "over"
+    }
+  ],
+  "camera": {
+    "turn": 150,
+    "lift": 6,
+    "zoom": 1,
+    "crop": "upper"
+  },
+  "poses": {
+    "start": {
+      "hips": 0.996,
+      "hipsForward": 0,
+      "lift": 0.965,
+      "bar": [
+        0.95,
+        0.16
+      ],
+      "lean": -4,
+      "spine": 0,
+      "neck": 0,
+      "armL": {
+        "upper": [
+          0.75,
+          -0.65,
+          0.05
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "armR": {
+        "upper": [
+          0.75,
+          -0.65,
+          0.05
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "footL": {
+        "at": [
+          1.5,
+          0,
+          0.48
+        ],
+        "turn": 10,
+        "heel": 0,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          1.5,
+          0,
+          0.48
+        ],
+        "turn": 10,
+        "heel": 0,
+        "knee": 0
+      }
+    },
+    "end": {
+      "hips": 0.996,
+      "hipsForward": 0,
+      "lift": 0.965,
+      "bar": [
+        0.12,
+        0.24
+      ],
+      "lean": -14,
+      "spine": 0,
+      "neck": -4,
+      "armL": {
+        "upper": [
+          0.75,
+          -0.65,
+          0.05
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "armR": {
+        "upper": [
+          0.75,
+          -0.65,
+          0.05
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "footL": {
+        "at": [
+          1.5,
+          0,
+          0.48
+        ],
+        "turn": 10,
+        "heel": 0,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          1.5,
+          0,
+          0.48
+        ],
+        "turn": 10,
+        "heel": 0,
+        "knee": 0
+      }
+    }
+  }
+}

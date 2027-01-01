@@ -1,0 +1,160 @@
+{
+  "version": 3,
+  "name": "Kniebeugen",
+  "trainwiseId": null,
+  "figure": "m",
+  "support": "stand",
+  "hold": [
+    "foot.L",
+    "foot.R"
+  ],
+  "timing": {
+    "forward": 1.2,
+    "holdEnd": 0.25,
+    "back": 1,
+    "holdStart": 0.25
+  },
+  "still": 1,
+  "muscles": {
+    "quadrizeps": "primary",
+    "gesaess": "primary",
+    "beinbeuger": "secondary",
+    "unterer_ruecken": "secondary"
+  },
+  "equipment": [
+    {
+      "type": "langhantel",
+      "carried": "back",
+      "width": 2.0,
+      "grip": "over"
+    }
+  ],
+  "camera": {
+    "turn": 50,
+    "lift": 8,
+    "zoom": 1,
+    "crop": "full"
+  },
+  "poses": {
+    "start": {
+      "hips": 0.996,
+      "hipsForward": 0,
+      "lift": 0.965,
+      "bar": [
+        0.9,
+        0
+      ],
+      "lean": 6,
+      "spine": 0,
+      "neck": -4,
+      "armL": {
+        "upper": [
+          0.3,
+          -0.906,
+          -0.423
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "armR": {
+        "upper": [
+          0.3,
+          -0.906,
+          -0.423
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "footL": {
+        "at": [
+          1.75,
+          0,
+          0
+        ],
+        "turn": 18,
+        "heel": 0,
+        "knee": 6
+      },
+      "footR": {
+        "at": [
+          1.75,
+          0,
+          0
+        ],
+        "turn": 18,
+        "heel": 0,
+        "knee": 6
+      }
+    },
+    "end": {
+      "hips": 0.52,
+      "hipsForward": -0.15,
+      "lift": 0.965,
+      "bar": [
+        0.9,
+        0
+      ],
+      "lean": 38,
+      "spine": 4,
+      "neck": -28,
+      "armL": {
+        "upper": [
+          0.3,
+          -0.906,
+          -0.423
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "armR": {
+        "upper": [
+          0.3,
+          -0.906,
+          -0.423
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "footL": {
+        "at": [
+          1.75,
+          0,
+          0
+        ],
+        "turn": 18,
+        "heel": 0,
+        "knee": 6
+      },
+      "footR": {
+        "at": [
+          1.75,
+          0,
+          0
+        ],
+        "turn": 18,
+        "heel": 0,
+        "knee": 6
+      }
+    }
+  }
+}

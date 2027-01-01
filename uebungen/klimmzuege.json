@@ -1,0 +1,154 @@
+{
+  "version": 3,
+  "name": "Klimmzüge",
+  "trainwiseId": null,
+  "figure": "m",
+  "support": "hang",
+  "hold": [],
+  "timing": {
+    "forward": 1.2,
+    "holdEnd": 0.25,
+    "back": 1,
+    "holdStart": 0.25
+  },
+  "still": 1,
+  "muscles": {
+    "oberer_ruecken": "primary",
+    "bizeps": "secondary"
+  },
+  "equipment": [
+    {
+      "type": "klimmzugstange",
+      "width": 1.75,
+      "grip": "over"
+    }
+  ],
+  "camera": {
+    "turn": 150,
+    "lift": 4,
+    "zoom": 1,
+    "crop": "upper"
+  },
+  "poses": {
+    "start": {
+      "hips": 0.996,
+      "hipsForward": 0,
+      "lift": 0.965,
+      "bar": [
+        0.96,
+        0.08
+      ],
+      "lean": 0,
+      "spine": 0,
+      "neck": 0,
+      "armL": {
+        "upper": [
+          0.75,
+          -0.65,
+          0.05
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "armR": {
+        "upper": [
+          0.75,
+          -0.65,
+          0.05
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "footL": {
+        "at": [
+          0.8,
+          -0.86,
+          -0.3
+        ],
+        "turn": 4,
+        "heel": 42,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          0.8,
+          -0.86,
+          -0.3
+        ],
+        "turn": 4,
+        "heel": 42,
+        "knee": 0
+      }
+    },
+    "end": {
+      "hips": 0.996,
+      "hipsForward": 0,
+      "lift": 0.965,
+      "bar": [
+        0.2,
+        0.24
+      ],
+      "lean": -10,
+      "spine": 0,
+      "neck": -8,
+      "armL": {
+        "upper": [
+          0.75,
+          -0.65,
+          0.05
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "armR": {
+        "upper": [
+          0.75,
+          -0.65,
+          0.05
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0
+      },
+      "footL": {
+        "at": [
+          0.8,
+          -0.86,
+          -0.3
+        ],
+        "turn": 4,
+        "heel": 42,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          0.8,
+          -0.86,
+          -0.3
+        ],
+        "turn": 4,
+        "heel": 42,
+        "knee": 0
+      }
+    }
+  }
+}

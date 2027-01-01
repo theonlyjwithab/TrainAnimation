@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "uebungsbild-editor": { "command": "node", "args": ["scripts/mcp.mjs"] }
+  }
+}

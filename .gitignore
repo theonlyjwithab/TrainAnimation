@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+# Zwischenstand einer neuen Ausgabe, bis er übernommen ist
+ausgabe/neu/
+# Gelöschte Übungen
+uebungen/papierkorb/
+# Rohe Übungsliste aus TrainWise: enthält Namen anderer Konten
+/uebungen.json

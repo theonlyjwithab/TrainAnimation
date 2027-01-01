@@ -1,0 +1,227 @@
+{
+  "version": 3,
+  "name": "Unterarmstütz",
+  "trainwiseId": null,
+  "figure": "m",
+  "support": "forearms",
+  "hold": [
+    "foot.L",
+    "foot.R",
+    "hand.L",
+    "hand.R"
+  ],
+  "timing": {
+    "forward": 1.2,
+    "holdEnd": 0.25,
+    "back": 1,
+    "holdStart": 0.25
+  },
+  "still": 0,
+  "isometric": true,
+  "muscles": {
+    "bauch": "primary",
+    "schultern": "secondary",
+    "unterer_ruecken": "secondary"
+  },
+  "equipment": [
+    {
+      "type": "matte"
+    }
+  ],
+  "camera": {
+    "turn": 58,
+    "lift": 1,
+    "zoom": 1,
+    "crop": "full"
+  },
+  "poses": {
+    "start": {
+      "hips": 0.996,
+      "hipsForward": 0,
+      "lift": 0.965,
+      "bar": [
+        0.9,
+        0
+      ],
+      "lean": 0,
+      "spine": 0,
+      "neck": -10,
+      "armL": {
+        "upper": [
+          0.1,
+          -1,
+          -0.1
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0,
+        "hand": {
+          "at": [
+            0.95,
+            0,
+            1
+          ],
+          "fingers": [
+            0,
+            0,
+            1
+          ],
+          "face": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "armR": {
+        "upper": [
+          0.1,
+          -1,
+          -0.1
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0,
+        "hand": {
+          "at": [
+            0.95,
+            0,
+            1
+          ],
+          "fingers": [
+            0,
+            0,
+            1
+          ],
+          "face": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "footL": {
+        "at": [
+          0.8,
+          0,
+          0
+        ],
+        "turn": 8,
+        "heel": 0,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          0.8,
+          0,
+          0
+        ],
+        "turn": 8,
+        "heel": 0,
+        "knee": 0
+      }
+    },
+    "end": {
+      "hips": 0.996,
+      "hipsForward": 0,
+      "lift": 0.965,
+      "bar": [
+        0.9,
+        0
+      ],
+      "lean": 0,
+      "spine": 0,
+      "neck": -10,
+      "armL": {
+        "upper": [
+          0.1,
+          -1,
+          -0.1
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0,
+        "hand": {
+          "at": [
+            0.95,
+            0,
+            1
+          ],
+          "fingers": [
+            0,
+            0,
+            1
+          ],
+          "face": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "armR": {
+        "upper": [
+          0.1,
+          -1,
+          -0.1
+        ],
+        "fore": [
+          0,
+          -1,
+          0.1
+        ],
+        "roll": 0,
+        "wrist": 0,
+        "hand": {
+          "at": [
+            0.95,
+            0,
+            1
+          ],
+          "fingers": [
+            0,
+            0,
+            1
+          ],
+          "face": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "footL": {
+        "at": [
+          0.8,
+          0,
+          0
+        ],
+        "turn": 8,
+        "heel": 0,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          0.8,
+          0,
+          0
+        ],
+        "turn": 8,
+        "heel": 0,
+        "knee": 0
+      }
+    }
+  }
+}

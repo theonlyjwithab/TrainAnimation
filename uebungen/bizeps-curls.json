@@ -1,0 +1,158 @@
+{
+  "version": 3,
+  "name": "Bizeps Curls",
+  "trainwiseId": null,
+  "figure": "m",
+  "muscles": {
+    "bizeps": "primary"
+  },
+  "equipment": [
+    {
+      "type": "kurzhantel",
+      "heldBy": [
+        "hand.L",
+        "hand.R"
+      ]
+    }
+  ],
+  "poses": {
+    "start": {
+      "hips": 0.996,
+      "lean": 0,
+      "spine": 0,
+      "neck": 0,
+      "armL": {
+        "upper": [
+          0.1564,
+          -0.9877,
+          0
+        ],
+        "fore": [
+          0.1541,
+          -0.9727,
+          0.1736
+        ],
+        "roll": 75,
+        "wrist": 0
+      },
+      "armR": {
+        "upper": [
+          0.1564,
+          -0.9877,
+          0
+        ],
+        "fore": [
+          0.1541,
+          -0.9727,
+          0.1736
+        ],
+        "roll": 75,
+        "wrist": 0
+      },
+      "hipsForward": 0,
+      "footL": {
+        "at": [
+          1.2,
+          0,
+          0
+        ],
+        "turn": 10,
+        "heel": 0,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          1.2,
+          0,
+          0
+        ],
+        "turn": 10,
+        "heel": 0,
+        "knee": 0
+      },
+      "lift": 0.965,
+      "bar": [
+        0.9,
+        0
+      ]
+    },
+    "end": {
+      "hips": 0.996,
+      "lean": 0,
+      "spine": 0,
+      "neck": 0,
+      "armL": {
+        "upper": [
+          0.1564,
+          -0.9781,
+          0.1375
+        ],
+        "fore": [
+          -0.1128,
+          0.7566,
+          0.6441
+        ],
+        "roll": 0,
+        "wrist": 5
+      },
+      "armR": {
+        "upper": [
+          0.1564,
+          -0.9781,
+          0.1375
+        ],
+        "fore": [
+          -0.1128,
+          0.7566,
+          0.6441
+        ],
+        "roll": 0,
+        "wrist": 5
+      },
+      "hipsForward": 0,
+      "footL": {
+        "at": [
+          1.2,
+          0,
+          0
+        ],
+        "turn": 10,
+        "heel": 0,
+        "knee": 0
+      },
+      "footR": {
+        "at": [
+          1.2,
+          0,
+          0
+        ],
+        "turn": 10,
+        "heel": 0,
+        "knee": 0
+      },
+      "lift": 0.965,
+      "bar": [
+        0.9,
+        0
+      ]
+    }
+  },
+  "timing": {
+    "forward": 1,
+    "holdEnd": 0.25,
+    "back": 1.25,
+    "holdStart": 0.25
+  },
+  "camera": {
+    "turn": 35,
+    "lift": 6,
+    "zoom": 1,
+    "crop": "upper"
+  },
+  "still": 0.6,
+  "hold": [
+    "foot.L",
+    "foot.R"
+  ],
+  "support": "stand"
+}
